@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102889384000",
+    "project_id": "thyearproject-346f6",
+    "storage_bucket": "thyearproject-346f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102889384000:android:47286eec639490b4a517a5",
+        "android_client_info": {
+          "package_name": "com.zigzex.food_donate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2m4cu5CLLDsX9m5bDCxYUuOhjBz4LVu0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
