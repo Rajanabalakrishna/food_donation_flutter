@@ -8,6 +8,7 @@ import 'package:food_donate/router.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'Screens/Introduction_Screen.dart';
 import 'dashboard/dashboard_Screen.dart';
 
 import 'firebase_msg.dart';
@@ -80,7 +81,7 @@ class MyAppState extends State<MyApp> {
             return const NgoDashboardScreen();
           }
 
-          return const DonorSignUpScreen();
+          return const LandingPage();
         },
       ),
     );

@@ -13,7 +13,7 @@ class FoodDonationService {
         // FIXED: Changed path from /api/donations/count/ to /api/donor/donation-count/
         Uri.parse('$baseUrl/api/donor/donation-count/$userId'),
         headers: {
-          'Content-Type': 'application/json; charset=UTF-8',
+          'Content-Type': 'application/json; charset=UTF-8','ngrok-skip-browser-warning': 'true',
         },
       );
 
@@ -37,7 +37,7 @@ class FoodDonationService {
       final response = await http.get(
         Uri.parse('$baseUrl/api/donations/$userId'),
         headers: {
-          'Content-Type': 'application/json; charset=UTF-8',
+          'Content-Type': 'application/json; charset=UTF-8','ngrok-skip-browser-warning': 'true',
         },
       );
 
@@ -81,7 +81,7 @@ class FoodDonationService {
       final response = await http.get(
         Uri.parse('$baseUrl/api/donations/$userId?limit=$limit'),
         headers: {
-          'Content-Type': 'application/json; charset=UTF-8',
+          'Content-Type': 'application/json; charset=UTF-8','ngrok-skip-browser-warning': 'true',
         },
       );
 
@@ -104,7 +104,7 @@ class FoodDonationService {
       final response = await http.get(
         Uri.parse('$baseUrl/api/donations/$userId'),
         headers: {
-          'Content-Type': 'application/json; charset=UTF-8',
+          'Content-Type': 'application/json; charset=UTF-8','ngrok-skip-browser-warning': 'true',
         },
       );
 

@@ -2,9 +2,10 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:food_donate/Auth/login_Screen.dart';
 import 'package:food_donate/Auth/signUp_screen.dart';
-import 'package:food_donate/HomeScreen.dart';
+
 
 import 'Auth/otp_screen.dart';
+import 'cloth/cloth_donate_screen.dart';
 import 'dashboard/dashboard_Screen.dart';
 import 'foodDonationScreen/foodDonationScreen.dart';
 import 'ngo/ngo_dasboard.dart';
@@ -81,11 +82,13 @@ Route<dynamic> generateRoute(RouteSettings routeSettings) {
         builder: (_) => const DonorLoginScreen(),
       );
 
-    case Homescreen.route:
+    case '/donate-clothes': // Or use ClothDonationScreen.routeName
       return MaterialPageRoute(
         settings: routeSettings,
-        builder: (_) => const Homescreen(),
+        builder: (_) => const ClothDonateScreen(),
       );
+
+
 
     case OtpVerificationScreen.routeName:
       var email = routeSettings.arguments as String;
