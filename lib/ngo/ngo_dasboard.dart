@@ -643,12 +643,20 @@ class _NgoDashboardScreenState extends State<NgoDashboardScreen>
           _buildActionCard(
             icon: Icons.food_bank_rounded,
             title: "Browse Food Donations",
-            subtitle:
-            "View and accept available food donations",
+            subtitle: "View and accept available food donations",
             color: AppTheme.successColor,
             onTap: () {
-              Navigator.pushNamed(
-                  context, '/ngo-food-list');
+              Navigator.pushNamed(context, '/ngo-food-list');
+            },
+          ),
+          const SizedBox(height: 10),
+          _buildActionCard(
+            icon: Icons.checkroom_rounded,
+            title: "Browse Cloth Donations",
+            subtitle: "View and book available clothing items",
+            color: const Color(0xFF6C63FF),
+            onTap: () {
+              Navigator.pushNamed(context, '/ngo-cloth-list');
             },
           ),
           const SizedBox(height: 10),
@@ -663,8 +671,7 @@ class _NgoDashboardScreenState extends State<NgoDashboardScreen>
           _buildActionCard(
             icon: Icons.history_rounded,
             title: "View History",
-            subtitle:
-            "Track past donations and activity",
+            subtitle: "Track past donations and activity",
             color: AppTheme.warningColor,
             onTap: () {},
           ),
@@ -672,8 +679,7 @@ class _NgoDashboardScreenState extends State<NgoDashboardScreen>
           _buildActionCard(
             icon: Icons.analytics_rounded,
             title: "Impact Analytics",
-            subtitle:
-            "See your organization's reach and stats",
+            subtitle: "See your organization's reach and stats",
             color: AppTheme.purpleColor,
             onTap: () {},
           ),
@@ -681,6 +687,7 @@ class _NgoDashboardScreenState extends State<NgoDashboardScreen>
       ),
     );
   }
+
 
   Widget _buildActionCard({
     required IconData icon,

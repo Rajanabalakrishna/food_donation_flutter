@@ -5,6 +5,7 @@ import 'package:food_donate/Auth/signUp_screen.dart';
 
 
 import 'Auth/otp_screen.dart';
+import 'cloth/available_cloth_list_screen.dart';
 import 'cloth/cloth_donate_screen.dart';
 import 'dashboard/dashboard_Screen.dart';
 import 'foodDonationScreen/foodDonationScreen.dart';
@@ -87,6 +88,14 @@ Route<dynamic> generateRoute(RouteSettings routeSettings) {
         settings: routeSettings,
         builder: (_) => const ClothDonateScreen(),
       );
+
+    case '/ngo-cloth-list': // Or use ClothDonationScreen.routeName
+      return MaterialPageRoute(
+        settings: routeSettings,
+        builder: (_) =>  AvailableClothListScreen(),
+      );
+
+
 
 
 
